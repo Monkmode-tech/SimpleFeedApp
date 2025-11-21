@@ -30,3 +30,7 @@ struct RemoteImage: View {
         } catch {}
     }
 }
+
+#Preview {
+    RemoteImage(url: "https://via.placeholder.com/100", isConnected: true)
+}

@@ -15,3 +15,7 @@ struct MovieRow: View {
         .padding(.vertical, 4)
     }
 }
+
+#Preview {
+    MovieRow(movie: Movie(id: "1", title: "Sample Movie", imageURL: "https://via.placeholder.com/100"), isConnected: true)
+}

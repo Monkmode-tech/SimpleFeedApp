@@ -42,3 +42,7 @@ struct ContentView: View {
         .task { await store.loadInitial() }
     }
 }
+
+#Preview {
+    ContentView()
+}
